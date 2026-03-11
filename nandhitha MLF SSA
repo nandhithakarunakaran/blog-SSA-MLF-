@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Retrieval-Based vs Generative Conversational Models</title>
+
+<style>
+
+/* Reset */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Segoe UI', sans-serif;
+}
+
+/* Body */
+
+body{
+background:linear-gradient(120deg,#eef2ff,#f8fafc);
+color:#333;
+line-height:1.6;
+}
+
+/* Navbar */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 80px;
+background:#111827;
+color:white;
+}
+
+nav h2{
+color:#60a5fa;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav ul li{
+cursor:pointer;
+}
+
+/* Hero Section */
+
+.hero{
+text-align:center;
+padding:100px 20px;
+background:linear-gradient(135deg,#66ffe0,#bf80ff);
+color:white;
+}
+
+.hero h1{
+font-size:44px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+opacity:0.9;
+}
+
+/* Container */
+
+.container{
+width:75%;
+margin:auto;
+padding:50px 0;
+}
+
+/* Blog Cards */
+
+.card{
+background:white;
+padding:30px;
+margin-bottom:30px;
+border-radius:14px;
+box-shadow:0 8px 25px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+/* Special Sections */
+
+.retrieval{
+border-left:8px solid #3b82f6;
+}
+
+.generative{
+border-left:8px solid #10b981;
+}
+
+.conclusion{
+background:linear-gradient(120deg,#88caf3,#bee5ae);
+}
+
+/* Headings */
+
+h2{
+margin-bottom:12px;
+color:#1f2937;
+}
+
+/* Table */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:15px;
+}
+
+th{
+background:#6366f1;
+color:white;
+padding:12px;
+}
+
+td{
+border:1px solid #ddd;
+padding:12px;
+text-align:center;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:25px;
+background:#111827;
+color:white;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav>
+<h2>AI Blog</h2>
+<ul>
+<li>Home</li>
+<li>Articles</li>
+<li>About</li>
+<li>Contact</li>
+</ul>
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+<h1>Retrieval-Based vs Generative Conversational Models</h1>
+<p>Understanding how AI chatbots generate intelligent conversations</p>
+</section>
+
+<!-- Blog Content -->
+
+<section class="container">
+
+<div class="card">
+<h2>Introduction</h2>
+<p>
+Conversational Artificial Intelligence plays a major role in modern
+chatbots and virtual assistants. It enables machines to interact with
+humans using natural language. Two main approaches used to build
+conversational systems are Retrieval-Based models and Generative
+models.
+</p>
+</div>
+
+<div class="card retrieval">
+<h2>Retrieval-Based Conversational Models</h2>
+<p>
+Retrieval-based models work by selecting the most appropriate response
+from a predefined set of responses. These systems use pattern matching
+and information retrieval techniques to determine the best answer.
+They are widely used in customer support chatbots where accurate
+responses are required.
+</p>
+</div>
+
+<div class="card generative">
+<h2>Generative Conversational Models</h2>
+<p>
+Generative models create new responses dynamically using machine
+learning and deep learning algorithms. Unlike retrieval-based systems,
+they are capable of producing unique responses for different user
+inputs. These models enable more natural and flexible conversations.
+</p>
+</div>
+
+<div class="card">
+<h2>Comparison Between Models</h2>
+
+<table>
+
+<tr>
+<th>Feature</th>
+<th>Retrieval-Based</th>
+<th>Generative</th>
+</tr>
+
+<tr>
+<td>Response Type</td>
+<td>Predefined responses</td>
+<td>Generated responses</td>
+</tr>
+
+<tr>
+<td>Flexibility</td>
+<td>Limited</td>
+<td>High</td>
+</tr>
+
+<tr>
+<td>Complexity</td>
+<td>Simple to implement</td>
+<td>Advanced AI techniques</td>
+</tr>
+
+<tr>
+<td>Accuracy</td>
+<td>More reliable</td>
+<td>Sometimes unpredictable</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="card conclusion">
+<h2>Conclusion</h2>
+<p>
+Both retrieval-based and generative conversational models are important
+in the development of intelligent AI systems. Retrieval-based models
+provide reliable responses using predefined data, while generative
+models offer flexibility by generating new responses dynamically.
+Choosing the right model depends on the requirements of the application.
+</p>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 AI Technology Blog</p>
+</footer>
+
+</body>
+</html>
